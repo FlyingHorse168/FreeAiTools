@@ -470,6 +470,7 @@ A curated list of AI image processing, generation, editing and enhancement tools
 - [Based AI](https://www.basedlabs.ai/) - Intuitive AI video creation interface.
 - [klingai](https://app.klingai.com/global/) - AI creative studio with image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI video generator that instantly transforms text into stunning videos.
+- [ToHD](https://tohd.video/?utm_source=github) - Free AI video upscaler that runs entirely in your browser on WebGPU (no signup, no watermark, no upload).
 
 ### Animation
 
