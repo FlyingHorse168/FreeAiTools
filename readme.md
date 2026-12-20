@@ -159,6 +159,7 @@ Welcome to Free AI Tools! Explore my curated AI list covering top generative AI 
 - [DeepL Write](https://www.deepl.com/write) - AI writing tool to improve written communication.
 - [Headlinesai.pro](https://www.headlinesai.pro/) - Generate eye-catching, optimized headlines for content across YouTube, Medium, Indie Hackers and Reddit platforms.
 - [GPTLocalhost](https://gptlocalhost.com/demo/) - Local LLM add-in for Microsoft Word, use local LLM in Word, fully local alternative to "Copilot in Word".
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### ChatGPT Extensions
 
