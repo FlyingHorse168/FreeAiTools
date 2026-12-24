@@ -95,6 +95,7 @@ Welcome to Free AI Tools! Explore my curated AI list covering top generative AI 
 - [GPT-4o Mini](https://altern.ai/ai/gpt-4o-mini) - Advancing cost-effective intelligence.
 
 ### Chatbots
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat with no sign-up from Seb AI Inc, with free S1 Mini, S1, S1 Pro, S2 Coder and S3 models, premium S4 and S4.1, plus API, tools and reasoning.
 
 - [ChatGPT](https://chatgpt.com) - OpenAI's conversational large language model.
 - [Bing Chat](https://www.bing.com/chat) - Conversational AI language model powered by Microsoft Bing.
